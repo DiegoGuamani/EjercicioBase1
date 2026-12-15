@@ -11,47 +11,47 @@ export default function App() {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>
-        Mi Institución Educativa
+        Mi agenda
       </Text>
 
       <Text style={styles.subtitle}>
-        ¡Bienvenido a nuestra institución educativa!
+        ¡Hola, Juan! Bienvenido a tu agenda personal.
       </Text>
 
       <TouchableOpacity
         style={styles.button}
         onPress={() =>
           Alert.alert(
-            'Oferta académica',
-            'Ofrecemos diferentes programas educativos para tu formación.'
+            'Clases',
+            'Aquí puedes consultar tus clases y horarios.'
           )
         }
       >
-        <Text style={styles.buttonText}>Oferta académica</Text>
+        <Text style={styles.buttonText}>Clases</Text>
       </TouchableOpacity>
 
       <TouchableOpacity
         style={styles.button}
         onPress={() =>
           Alert.alert(
-            'Horarios',
-            'Nuestro horario de atención es de lunes a viernes.'
+            'Actividades',
+            'Aquí puedes organizar tus actividades diarias.'
           )
         }
       >
-        <Text style={styles.buttonText}>Horarios</Text>
+        <Text style={styles.buttonText}>Actividades</Text>
       </TouchableOpacity>
 
       <TouchableOpacity
         style={styles.button}
         onPress={() =>
           Alert.alert(
-            'Contacto',
-            'Comunícate con nuestra institución para más información.'
+            'Recordatorios',
+            '¡No olvides tus tareas y actividades pendientes!'
           )
         }
       >
-        <Text style={styles.buttonText}>Contacto</Text>
+        <Text style={styles.buttonText}>Recordatorios</Text>
       </TouchableOpacity>
     </View>
   );
@@ -66,11 +66,10 @@ const styles = StyleSheet.create({
     padding: 20,
   },
   title: {
-    fontSize: 27,
+    fontSize: 30,
     fontWeight: 'bold',
     color: '#174A7E',
     marginBottom: 20,
-    textAlign: 'center',
   },
   subtitle: {
     fontSize: 17,
